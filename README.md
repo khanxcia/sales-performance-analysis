@@ -40,3 +40,4 @@ Add your dashboard screenshot here.
 
 ## Conclusion
 This project demonstrates practical skills in sales data analysis, KPI reporting, data visualization and business insight generation.
+![Sales Dashboard](Dashboard_Screenshot.png)
