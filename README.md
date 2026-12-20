@@ -36,8 +36,7 @@ An interactive Sales Performance Dashboard developed using Microsoft Power BI an
 - Product-wise sales and profit comparison.
 
 ## Project Preview
-Add your dashboard screenshot here.
+![Sales Dashboard](Dashboard_Screenshot.png)
 
 ## Conclusion
 This project demonstrates practical skills in sales data analysis, KPI reporting, data visualization and business insight generation.
-![Sales Dashboard](Dashboard_Screenshot.png)
